@@ -1,0 +1,204 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+h1, h2, h3,h4,h5 {
+
+color: #0070bc ;
+}
+
+h6 {
+color: #afb1b3;
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #0070bc;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #0070bc;
+}
+
+.btn-primary1 {
+  background-color: #0070bc;
+  border-color: #0070bc;
+  color:#0070bc;
+}
+
+
+
+.form-label1 {
+    font-weight: 600; /* Make labels slightly bolder */
+    color: #f8f9fa; /* Darker label color */
+    margin-bottom: 8px; /* Space between label and input field */
+    border-color: #0070bc;
+}
+ .search-input {
+            padding: 14px 28px; /* Larger padding for search input */
+            font-size: 1.05rem; /* Slightly larger font for search input */
+            border-radius: 6px; /* Slightly more rounded corners */
+        }
+  .search-button {
+            padding: 10px 15px; /* Larger padding for search button */
+            font-size: 1.05rem; /* Slightly larger font for search button */
+            border-radius: 6px; /* Slightly more rounded corners */
+        }
+
+.form-control1 {
+    padding: 10px 50px; /* More padding inside input fields */
+    border-radius: 6px; /* Slightly more rounded input fields */
+    font-size: 1rem; /* Consistent font size */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for focus effect */
+    border: 1px solid #0070bc;
+    
+  }
+
+.form-control1:focus {
+  outline: none; /* Remove default focus outline */  
+  border-color: #0070bc; /* Primary blue border on focus */
+  box-shadow: 32 136 248 0.25rem rgba(32, 136, 248, 0.895); /* Subtle glowing shadow on focus */
+}
+
+textarea.form-control1 {
+    resize: vertical; /* Allow vertical resizing only */
+    min-height: 60px; /* Ensure message box has a decent minimum height */
+    border-color: #0070bc;
+  }
+
+/* --- Submit Button Styling --- */
+.btn-primary1 {
+    background-color: #0070bc; /* Bootstrap's primary blue */
+    border-color: #0070bc;
+    padding: 10px 28px; /* Larger padding for a more prominent button */
+    font-size: 1.1rem; /* Slightly larger font */
+    font-weight: bold; /* Bold text */
+    border-radius: 6px; /* Match input field rounding */
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+    color: #f8f9fa;
+  }
+
+.btn-primary1:hover {
+    background-color: #0070bc; /* Darker blue on hover */
+    border-color: #0070bc;
+    transform: translateY(-2px); /* Slight lift effect on hover */
+    color: #f8f9fa;
+  }
+
+.btn-primary1:active {
+    background-color: #0070bc; /* Even darker blue when clicked */
+    border-color: #0070bc;
+    transform: translateY(0); /* Press down effect */
+}
+
+ 
+
+.contact-container {
+            background-color: #f8f9fa; /* White background for the form container */
+            padding: 40px;
+            border-radius: 15px; /* Rounded corners for the container */
+            box-shadow: 0 10px 30px rgba(32, 136, 248, 0.1); /* Soft shadow for depth */
+            max-width: 500px; /* Maximum width for the container */
+            width: 100%; /* Full width up to max-width */
+        }
+        .contact-container h2 {
+            color: #0070bc; /* Dark grey heading color */
+            margin-bottom: 30px;
+            font-weight: 700; /* Bold heading */
+            text-align: right;
+        }
+        .form-label {
+            font-weight: 600; /* Slightly bolder labels */
+            color: #0070bc; /* Darker grey for labels */
+        }
+
+        
+        .form-control {
+            font-size: 1rem; /* Consistent font size for input fields */
+            border-radius: 8px; /* Rounded corners for input fields */
+            padding: 12px 14px; /* Ample padding inside input fields */
+            border: 1px solid #f8f9fa; /* Light grey border */
+            transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth transition on focus */
+        }
+        .form-control:focus {
+            border-color: #0070bc; /* Blue border on focus */
+            box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25); /* Light blue shadow on focus */
+        }
+        textarea.form-control {
+            
+            min-height: 120px; /* Minimum height for the message textarea */
+            resize: vertical; /* Allow vertical resizing */
+        }
+           .btn-primary {
+            background-color: #0070bc; /* Bootstrap primary blue */
+            border-color: #0070bc;
+            border-radius: 8px; /* Rounded corners for the button */
+            padding: 12px 25px;
+            font-size: 1.1rem; /* Larger font size for the button */
+            font-weight: 600;
+            transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out, transform 0.2s ease-in-out; /* Smooth transitions for hover effects */
+           /* width: 100%; /* Full width button */
+        }
+        .btn-primary:hover {
+            background-color: #0070bc; /* Darker blue on hover */
+            border-color: #0070bc;
+            transform: translateY(-2px); /* Slight lift effect on hover */
+        }
+        .mb-3 {
+            margin-bottom: 1.5rem !important; /* Consistent spacing between form groups */
+        }
+        .mb-4 {
+            margin-bottom: 2rem !important; /* Slightly more space before the button */
+        }
+        /* Responsive adjustments for smaller screens */
+        @media (max-width: 500px) {
+            .contact-container {
+                padding: 25px; /* Reduce padding on small screens */
+            }
+            .contact-container h2 {
+                font-size: 1.8rem; /* Adjust heading size */
+            }
+            .btn-primary {
+                font-size: 1rem; /* Adjust button font size */
+                padding: 10px 20px; /* Adjust button padding */
+            }
+            
+        }
+
+        .form-control-blog {
+            outline: none; /* Remove default focus outline */  
+            padding: 10px 100px; /* More padding inside input fields */
+            border-radius: 6px; /* Slightly more rounded input fields */
+            font-size: 1rem; /* Consistent font size */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for focus effect */
+            border: 1px solid #0070bc;
+        }
+       
+        textarea.form-control-blog {
+            outline: none; /* Remove default focus outline */  
+            padding: 10px 300px; /* More padding inside input fields */
+            border-radius: 6px; /* Slightly more rounded input fields */
+            font-size: 1rem; /* Consistent font size */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for focus effect */
+            border: 1px solid #0070bc;
+        }
+
+        .techImagesContainer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+           
+        }
+
+        /* colors */
+.footer-blue {
+    background-color: #b0ccf1;
+}
